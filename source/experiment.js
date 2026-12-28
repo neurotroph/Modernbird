@@ -3675,10 +3675,11 @@ function logoNativeOrigins(mode) {
 }
 
 class LogoConsentGuard {
-  constructor(id, permissions, prefs, invalidate) {
+  constructor(id, permissions, prefs, addons, invalidate) {
     this.id=id;
     this.permissions=permissions;
     this.prefs=prefs;
+    this.addons=addons;
     this.invalidate=invalidate;
     this.consent=null;
     this.serial=0;
@@ -3697,6 +3698,13 @@ class LogoConsentGuard {
       this.notify();
     };
     permissions.addListener(this.permissionChanged);
+    // onShutdown does not say why an extension stops. Thunderbird announces a
+    // replacement with onInstalling just before it stops the installed version;
+    // disabling, removal and a failed installation announce themselves too.
+    this.updating=false;
+    const during=updating=>addon=>{if(addon.id===id)this.updating=updating;};
+    this.addonListener={onInstalling:during(true),onDisabling:during(false),onUninstalling:during(false),onOperationCancelled:during(false)};
+    addons.addAddonListener(this.addonListener);
     this.ready=this.restore();
   }
   clearCheckpoint() {
@@ -3754,10 +3762,12 @@ class LogoConsentGuard {
   }
   close(isAppShutdown) {
     this.closed=true;
+    this.addons.removeAddonListener(this.addonListener);
     this.permissions.removeListener(this.permissionChanged);
     this.listeners.clear();
-    // Only a normal application shutdown can checkpoint remaining consent.
-    if(isAppShutdown&&this.consent){
+    // Only a normal application shutdown or an update of this extension can
+    // checkpoint remaining consent.
+    if((isAppShutdown||this.updating)&&this.consent){
       try{
         this.prefs.setStringPref(LOGO_RESTART_PREF,JSON.stringify(this.consent));
         this.prefs.savePrefFile(null);
@@ -3774,7 +3784,8 @@ var modernMail = class extends ExtensionCommon.ExtensionAPI {
     if(!this.controller) {
       this.controller=new Controller(context.extension);
       const {ExtensionPermissions}=ChromeUtils.importESModule('resource://gre/modules/ExtensionPermissions.sys.mjs');
-      this.logoConsent=new LogoConsentGuard(context.extension.id,ExtensionPermissions,Services.prefs,()=>{
+      const {AddonManager}=ChromeUtils.importESModule('resource://gre/modules/AddonManager.sys.mjs');
+      this.logoConsent=new LogoConsentGuard(context.extension.id,ExtensionPermissions,Services.prefs,AddonManager,()=>{
         if(this.controller.settings)this.controller.settings.logoProvider='none';
         this.controller.logos.configure('none');
         this.controller.scheduleRefresh();

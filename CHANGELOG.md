@@ -10,6 +10,7 @@
 - The conversation view in the reading pane now uses the colours of the selected theme, including a custom Reader colour, instead of fixed white or near-black surfaces. Message bodies keep their native background.
 - macOS: the title bar and window buttons no longer overlap the toolbar of the compose window.
 - Text in Cards View and in the conversation view now follows Thunderbird's font size and font, with senders and subjects the same size as folder names. It was fixed at 14 px, which looked too large on macOS.
+- Online company logos stay approved when Modernbird is updated. Disabling or removing Modernbird, removing a required permission, or a crash still ends the approval.
 - Avatar initials and "Sender name only" parsing now take linear time on long or malformed sender text.
 
 ## 1.0.0 — First regular public GitHub release (27 December 2026)
