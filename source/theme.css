@@ -5437,6 +5437,12 @@
     padding-inline: 8px !important;
     border-block-end: 1px solid var(--y26-divider) !important;
   }
+  /* macOS draws the 22px title bar over the top of this toolbar; keep that space free. */
+  @media (-moz-platform: macos) {
+    #msgcomposeWindow #composeToolbar2 {
+      padding-block-start: 27px !important;
+    }
+  }
   #msgcomposeWindow #MsgHeadersToolbar {
     padding-block: 8px !important;
     padding-inline: 10px !important;
