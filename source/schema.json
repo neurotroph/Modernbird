@@ -55,7 +55,14 @@
                       "clay-studio",
                       "sunlit-yellow",
                       "bordeaux",
-                      "graphite-silk"
+                      "graphite-silk",
+                      "catppuccin-latte",
+                      "catppuccin-frappe",
+                      "catppuccin-macchiato",
+                      "catppuccin-mocha",
+                      "rose-pine-dawn",
+                      "rose-pine",
+                      "rose-pine-moon"
                     ],
                     "optional": "omit-key-if-missing"
                   },
@@ -521,7 +528,14 @@
                       "clay-studio",
                       "sunlit-yellow",
                       "bordeaux",
-                      "graphite-silk"
+                      "graphite-silk",
+                      "catppuccin-latte",
+                      "catppuccin-frappe",
+                      "catppuccin-macchiato",
+                      "catppuccin-mocha",
+                      "rose-pine-dawn",
+                      "rose-pine",
+                      "rose-pine-moon"
                     ],
                     "optional": "omit-key-if-missing"
                   },

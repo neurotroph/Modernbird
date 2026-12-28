@@ -6,6 +6,7 @@
 - New setting "Show sender address" (Settings → Message appearance) shows the sender's email address below the name in the reading pane header. Off by default, which keeps the previous display.
 - Selected items in the folder pane, calendar list, task filters and address book no longer have an accent line on their left edge. Keyboard focus markers are unchanged.
 - Hovering over mail folders, calendars, task filters and address books uses a lighter fill than the selected item.
+- Ready-made themes are now Modernbird Classic plus Catppuccin (Latte in light mode; Frappé, Macchiato and Mocha in dark mode) and Rosé Pine (Dawn in light mode; Rosé Pine and Moon in dark mode). The previous ready-made themes can no longer be chosen; one that is already saved, or used as the base of a Build your own theme, keeps working. Build your own is unchanged.
 - Avatar initials and "Sender name only" parsing now take linear time on long or malformed sender text.
 
 ## 1.0.0 — First regular public GitHub release (27 December 2026)

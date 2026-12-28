@@ -30,7 +30,7 @@ const defaults = {height:94, accent:'indigo', timeMode:'today', readerActionsMod
 // Y26 frozen selection IDs. Keep the three isolated script contexts in sync.
 const y26SelectionIds = {
   "mail": [ "proton", "gmail", "outlook", "apple", "yahoo", "fastmail", "zoho", "tuta", "spark", "emclient", "infomaniak" ],
-  "signature": [ "obsidian-gold", "atelier", "nordic-mist", "nocturne", "evergreen", "rosewood", "marina", "clay-studio", "bordeaux", "graphite-silk", "sunlit-yellow" ],
+  "signature": [ "obsidian-gold", "atelier", "nordic-mist", "nocturne", "evergreen", "rosewood", "marina", "clay-studio", "bordeaux", "graphite-silk", "sunlit-yellow", "catppuccin-latte", "catppuccin-frappe", "catppuccin-macchiato", "catppuccin-mocha", "rose-pine-dawn", "rose-pine", "rose-pine-moon" ],
   "palette": [ "neutral", "graphite", "oled", "slate", "midnight", "lavender", "tidepool", "evergreen", "juniper", "warm", "dune", "terracotta", "burgundy", "mulberry", "espresso" ],
   "accent": [ "a0", "a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10", "a11", "a13", "a14", "a15", "a16", "a17", "a18", "a19", "a20", "a21", "a22", "a23", "a24", "a26", "a27", "a28", "a29", "a30", "a31", "a32", "a33", "a37", "a38", "a39", "a40", "muted-sage", "champagne", "muted-peach", "dusty-rose", "dusty-crimson", "soft-graphite", "mist-grey" ]
 };

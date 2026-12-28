@@ -578,6 +578,72 @@
     --y26-light-textAccent: #256E78;
     --y26-light-unreadRow: #FFFFFF;
   }
+  :root[data-y26-light-kind="signature"][data-y26-light-preset="catppuccin-latte"] {
+    --y26-light-action: #8839EF;
+    --y26-light-actionBorderMain: #8839EF;
+    --y26-light-actionBorderRail: #8839EF;
+    --y26-light-actionText: #EFF1F5;
+    --y26-light-base: #EFF1F5;
+    --y26-light-controlBorder: #7C7F93;
+    --y26-light-divider: #CCD0DA;
+    --y26-light-field: #EFF1F5;
+    --y26-light-focusMain: #8839EF;
+    --y26-light-focusRail: #8839EF;
+    --y26-light-focusSelected: #8839EF;
+    --y26-light-hoverRow: #DCE0E8;
+    --y26-light-indicator: #8839EF;
+    --y26-light-list: #EFF1F5;
+    --y26-light-primaryText: #4C4F69;
+    --y26-light-readRow: #EFF1F5;
+    --y26-light-reader: #EFF1F5;
+    --y26-light-secondaryText: #5C5F77;
+    --y26-light-selectedHover: #C6CAD4;
+    --y26-light-selectedRow: #CCD0DA;
+    --y26-light-selectedSecondary: #51546D;
+    --y26-light-selectedText: #4C4F69;
+    --y26-light-sidebar: #E6E9EF;
+    --y26-light-sidebarDivider: #CCD0DA;
+    --y26-light-sidebarMuted: #5C5F77;
+    --y26-light-sidebarSelected: #CCD0DA;
+    --y26-light-sidebarSelectedSecondary: #555871;
+    --y26-light-sidebarSelectedText: #4C4F69;
+    --y26-light-sidebarText: #4C4F69;
+    --y26-light-textAccent: #853AE8;
+    --y26-light-unreadRow: #E6E9EF;
+  }
+  :root[data-y26-light-kind="signature"][data-y26-light-preset="rose-pine-dawn"] {
+    --y26-light-action: #286983;
+    --y26-light-actionBorderMain: #286983;
+    --y26-light-actionBorderRail: #286983;
+    --y26-light-actionText: #FAF4ED;
+    --y26-light-base: #FAF4ED;
+    --y26-light-controlBorder: #797593;
+    --y26-light-divider: #DFDAD9;
+    --y26-light-field: #FFFAF3;
+    --y26-light-focusMain: #907AA9;
+    --y26-light-focusRail: #907AA9;
+    --y26-light-focusSelected: #286983;
+    --y26-light-hoverRow: #E8E2DD;
+    --y26-light-indicator: #286983;
+    --y26-light-list: #FFFAF3;
+    --y26-light-primaryText: #464261;
+    --y26-light-readRow: #FFFAF3;
+    --y26-light-reader: #FFFAF3;
+    --y26-light-secondaryText: #65617F;
+    --y26-light-selectedHover: #CECACD;
+    --y26-light-selectedRow: #D6D2D3;
+    --y26-light-selectedSecondary: #555170;
+    --y26-light-selectedText: #464261;
+    --y26-light-sidebar: #FAF4ED;
+    --y26-light-sidebarDivider: #DFDAD9;
+    --y26-light-sidebarMuted: #716D8C;
+    --y26-light-sidebarSelected: #DFDAD9;
+    --y26-light-sidebarSelectedSecondary: #605C7A;
+    --y26-light-sidebarSelectedText: #464261;
+    --y26-light-sidebarText: #464261;
+    --y26-light-textAccent: #286983;
+    --y26-light-unreadRow: #F4EDE8;
+  }
   :root[data-y26-light-kind="custom"][data-y26-light-accent="champagne"] {
     --y26-light-action: #DCC8A4;
     --y26-light-actionBorderMain: #668B82;
@@ -3253,6 +3319,171 @@
     --y26-dark-sidebarText: #EEF9F6;
     --y26-dark-textAccent: #A4E0CF;
     --y26-dark-unreadRow: #1C393A;
+  }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-frappe"] {
+    --y26-dark-action: #CA9EE6;
+    --y26-dark-actionBorderMain: #CA9EE6;
+    --y26-dark-actionBorderRail: #CA9EE6;
+    --y26-dark-actionText: #232634;
+    --y26-dark-base: #303446;
+    --y26-dark-controlBorder: #838BA7;
+    --y26-dark-divider: #414559;
+    --y26-dark-field: #292C3C;
+    --y26-dark-focusMain: #BABBF1;
+    --y26-dark-focusRail: #BABBF1;
+    --y26-dark-focusSelected: #BABBF1;
+    --y26-dark-hoverRow: #414559;
+    --y26-dark-indicator: #CA9EE6;
+    --y26-dark-list: #303446;
+    --y26-dark-primaryText: #C6D0F5;
+    --y26-dark-readRow: #303446;
+    --y26-dark-reader: #303446;
+    --y26-dark-secondaryText: #B5BFE2;
+    --y26-dark-selectedHover: #4D5268;
+    --y26-dark-selectedRow: #51576D;
+    --y26-dark-selectedSecondary: #C3CDF1;
+    --y26-dark-selectedText: #C6D0F5;
+    --y26-dark-sidebar: #292C3C;
+    --y26-dark-sidebarDivider: #414559;
+    --y26-dark-sidebarMuted: #A5ADCE;
+    --y26-dark-sidebarSelected: #414559;
+    --y26-dark-sidebarSelectedSecondary: #B5BFE2;
+    --y26-dark-sidebarSelectedText: #C6D0F5;
+    --y26-dark-sidebarText: #C6D0F5;
+    --y26-dark-textAccent: #CA9EE6;
+    --y26-dark-unreadRow: #3A3E51;
+  }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-macchiato"] {
+    --y26-dark-action: #C6A0F6;
+    --y26-dark-actionBorderMain: #C6A0F6;
+    --y26-dark-actionBorderRail: #C6A0F6;
+    --y26-dark-actionText: #181926;
+    --y26-dark-base: #24273A;
+    --y26-dark-controlBorder: #8087A2;
+    --y26-dark-divider: #363A4F;
+    --y26-dark-field: #1E2030;
+    --y26-dark-focusMain: #B7BDF8;
+    --y26-dark-focusRail: #B7BDF8;
+    --y26-dark-focusSelected: #B7BDF8;
+    --y26-dark-hoverRow: #363A4F;
+    --y26-dark-indicator: #C6A0F6;
+    --y26-dark-list: #24273A;
+    --y26-dark-primaryText: #CAD3F5;
+    --y26-dark-readRow: #24273A;
+    --y26-dark-reader: #24273A;
+    --y26-dark-secondaryText: #A5ADCB;
+    --y26-dark-selectedHover: #44485F;
+    --y26-dark-selectedRow: #494D64;
+    --y26-dark-selectedSecondary: #B8C0E0;
+    --y26-dark-selectedText: #CAD3F5;
+    --y26-dark-sidebar: #1E2030;
+    --y26-dark-sidebarDivider: #363A4F;
+    --y26-dark-sidebarMuted: #A5ADCB;
+    --y26-dark-sidebarSelected: #363A4F;
+    --y26-dark-sidebarSelectedSecondary: #A5ADCB;
+    --y26-dark-sidebarSelectedText: #CAD3F5;
+    --y26-dark-sidebarText: #CAD3F5;
+    --y26-dark-textAccent: #C6A0F6;
+    --y26-dark-unreadRow: #2F3247;
+  }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-mocha"] {
+    --y26-dark-action: #CBA6F7;
+    --y26-dark-actionBorderMain: #CBA6F7;
+    --y26-dark-actionBorderRail: #CBA6F7;
+    --y26-dark-actionText: #11111B;
+    --y26-dark-base: #1E1E2E;
+    --y26-dark-controlBorder: #7F849C;
+    --y26-dark-divider: #313244;
+    --y26-dark-field: #181825;
+    --y26-dark-focusMain: #B4BEFE;
+    --y26-dark-focusRail: #B4BEFE;
+    --y26-dark-focusSelected: #B4BEFE;
+    --y26-dark-hoverRow: #313244;
+    --y26-dark-indicator: #CBA6F7;
+    --y26-dark-list: #1E1E2E;
+    --y26-dark-primaryText: #CDD6F4;
+    --y26-dark-readRow: #1E1E2E;
+    --y26-dark-reader: #1E1E2E;
+    --y26-dark-secondaryText: #A6ADC8;
+    --y26-dark-selectedHover: #404254;
+    --y26-dark-selectedRow: #45475A;
+    --y26-dark-selectedSecondary: #BAC2DE;
+    --y26-dark-selectedText: #CDD6F4;
+    --y26-dark-sidebar: #181825;
+    --y26-dark-sidebarDivider: #313244;
+    --y26-dark-sidebarMuted: #A6ADC8;
+    --y26-dark-sidebarSelected: #313244;
+    --y26-dark-sidebarSelectedSecondary: #A6ADC8;
+    --y26-dark-sidebarSelectedText: #CDD6F4;
+    --y26-dark-sidebarText: #CDD6F4;
+    --y26-dark-textAccent: #CBA6F7;
+    --y26-dark-unreadRow: #292A3B;
+  }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine"] {
+    --y26-dark-action: #EBBCBA;
+    --y26-dark-actionBorderMain: #EBBCBA;
+    --y26-dark-actionBorderRail: #EBBCBA;
+    --y26-dark-actionText: #191724;
+    --y26-dark-base: #191724;
+    --y26-dark-controlBorder: #6E6A86;
+    --y26-dark-divider: #26233A;
+    --y26-dark-field: #1F1D2E;
+    --y26-dark-focusMain: #C4A7E7;
+    --y26-dark-focusRail: #C4A7E7;
+    --y26-dark-focusSelected: #C4A7E7;
+    --y26-dark-hoverRow: #302D44;
+    --y26-dark-indicator: #EBBCBA;
+    --y26-dark-list: #191724;
+    --y26-dark-primaryText: #E0DEF4;
+    --y26-dark-readRow: #191724;
+    --y26-dark-reader: #191724;
+    --y26-dark-secondaryText: #9894B1;
+    --y26-dark-selectedHover: #47445A;
+    --y26-dark-selectedRow: #403D52;
+    --y26-dark-selectedSecondary: #B4B1CB;
+    --y26-dark-selectedText: #E0DEF4;
+    --y26-dark-sidebar: #1F1D2E;
+    --y26-dark-sidebarDivider: #26233A;
+    --y26-dark-sidebarMuted: #908CAA;
+    --y26-dark-sidebarSelected: #403D52;
+    --y26-dark-sidebarSelectedSecondary: #ACA9C4;
+    --y26-dark-sidebarSelectedText: #E0DEF4;
+    --y26-dark-sidebarText: #E0DEF4;
+    --y26-dark-textAccent: #EBBCBA;
+    --y26-dark-unreadRow: #26233A;
+  }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine-moon"] {
+    --y26-dark-action: #EA9A97;
+    --y26-dark-actionBorderMain: #EA9A97;
+    --y26-dark-actionBorderRail: #EA9A97;
+    --y26-dark-actionText: #232136;
+    --y26-dark-base: #232136;
+    --y26-dark-controlBorder: #908CAA;
+    --y26-dark-divider: #44415A;
+    --y26-dark-field: #2A273F;
+    --y26-dark-focusMain: #C4A7E7;
+    --y26-dark-focusRail: #C4A7E7;
+    --y26-dark-focusSelected: #C4A7E7;
+    --y26-dark-hoverRow: #393552;
+    --y26-dark-indicator: #EA9A97;
+    --y26-dark-list: #232136;
+    --y26-dark-primaryText: #E0DEF4;
+    --y26-dark-readRow: #232136;
+    --y26-dark-reader: #232136;
+    --y26-dark-secondaryText: #A4A0BC;
+    --y26-dark-selectedHover: #4B4862;
+    --y26-dark-selectedRow: #44415A;
+    --y26-dark-selectedSecondary: #BCB9D3;
+    --y26-dark-selectedText: #E0DEF4;
+    --y26-dark-sidebar: #2A273F;
+    --y26-dark-sidebarDivider: #44415A;
+    --y26-dark-sidebarMuted: #9490AE;
+    --y26-dark-sidebarSelected: #44415A;
+    --y26-dark-sidebarSelectedSecondary: #B4B1CB;
+    --y26-dark-sidebarSelectedText: #E0DEF4;
+    --y26-dark-sidebarText: #E0DEF4;
+    --y26-dark-textAccent: #EA9A97;
+    --y26-dark-unreadRow: #302D47;
   }
   :root[data-y26-dark-kind="custom"][data-y26-dark-accent="champagne"] {
     --y26-dark-action: #B7A17C;
@@ -9599,6 +9830,8 @@
   :root[data-y26-light-kind="signature"][data-y26-light-preset="evergreen"] { --y26-flag-light-rest: var(--y26-light-focusRail); --y26-flag-light-active: var(--y26-light-base); }
   :root[data-y26-light-kind="signature"][data-y26-light-preset="rosewood"] { --y26-flag-light-rest: var(--y26-light-focusRail); --y26-flag-light-active: var(--y26-light-focusRail); }
   :root[data-y26-light-kind="signature"][data-y26-light-preset="marina"] { --y26-flag-light-rest: var(--y26-light-focusRail); --y26-flag-light-active: var(--y26-light-focusRail); }
+  :root[data-y26-light-kind="signature"][data-y26-light-preset="catppuccin-latte"] { --y26-flag-light-rest: var(--y26-light-textAccent); --y26-flag-light-active: var(--y26-light-sidebarSelectedText); }
+  :root[data-y26-light-kind="signature"][data-y26-light-preset="rose-pine-dawn"] { --y26-flag-light-rest: var(--y26-light-textAccent); --y26-flag-light-active: var(--y26-light-sidebarSelectedText); }
   :root[data-y26-light-kind="signature"][data-y26-light-preset="clay-studio"] { --y26-flag-light-rest: var(--y26-light-sidebarMuted); --y26-flag-light-active: var(--y26-light-sidebarText); }
   :root[data-y26-light-kind="signature"][data-y26-light-preset="sunlit-yellow"] { --y26-flag-light-rest: var(--y26-light-sidebarMuted); --y26-flag-light-active: var(--y26-light-sidebarText); }
   :root[data-y26-light-kind="signature"][data-y26-light-preset="bordeaux"] { --y26-flag-light-rest: var(--y26-light-focusRail); --y26-flag-light-active: var(--y26-light-focusRail); }
@@ -9910,6 +10143,11 @@
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="evergreen"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="rosewood"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="marina"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-frappe"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-sidebarSelectedText); }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-macchiato"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-mocha"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
+  :root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine-moon"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-sidebarSelectedText); }
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="clay-studio"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="sunlit-yellow"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
   :root[data-y26-dark-kind="signature"][data-y26-dark-preset="bordeaux"] { --y26-flag-dark-rest: var(--y26-dark-textAccent); --y26-flag-dark-active: var(--y26-dark-textAccent); }
@@ -10222,6 +10460,14 @@
   --y26-light-unread-avatar-background: var(--y26-light-sidebarSelected);
   --y26-light-unread-avatar-text: var(--y26-light-sidebarSelectedText);
 }
+:root[data-y26-light-kind="signature"][data-y26-light-preset="catppuccin-latte"] {
+  --y26-light-unread-avatar-background: var(--y26-light-sidebarSelected);
+  --y26-light-unread-avatar-text: var(--y26-light-sidebarSelectedText);
+}
+:root[data-y26-light-kind="signature"][data-y26-light-preset="rose-pine-dawn"] {
+  --y26-light-unread-avatar-background: var(--y26-light-sidebarSelected);
+  --y26-light-unread-avatar-text: var(--y26-light-sidebarSelectedText);
+}
 :root[data-y26-light-kind="signature"][data-y26-light-preset="clay-studio"] {
   --y26-light-unread-avatar-background: var(--y26-light-field);
   --y26-light-unread-avatar-text: var(--y26-light-primaryText);
@@ -10403,6 +10649,26 @@
   --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
 }
 :root[data-y26-dark-kind="signature"][data-y26-dark-preset="marina"] {
+  --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
+  --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
+}
+:root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-frappe"] {
+  --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
+  --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
+}
+:root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-macchiato"] {
+  --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
+  --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
+}
+:root[data-y26-dark-kind="signature"][data-y26-dark-preset="catppuccin-mocha"] {
+  --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
+  --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
+}
+:root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine"] {
+  --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
+  --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
+}
+:root[data-y26-dark-kind="signature"][data-y26-dark-preset="rose-pine-moon"] {
   --y26-dark-unread-avatar-background: var(--y26-dark-readRow);
   --y26-dark-unread-avatar-text: var(--y26-dark-primaryText);
 }
