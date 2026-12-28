@@ -7,6 +7,7 @@
 - Selected items in the folder pane, calendar list, task filters and address book no longer have an accent line on their left edge. Keyboard focus markers are unchanged.
 - Hovering over mail folders, calendars, task filters and address books uses a lighter fill than the selected item.
 - Ready-made themes are now Modernbird Classic plus Catppuccin (Latte in light mode; Frappé, Macchiato and Mocha in dark mode) and Rosé Pine (Dawn in light mode; Rosé Pine and Moon in dark mode). The previous ready-made themes can no longer be chosen; one that is already saved, or used as the base of a Build your own theme, keeps working. Build your own is unchanged.
+- The conversation view in the reading pane now uses the colours of the selected theme, including a custom Reader colour, instead of fixed white or near-black surfaces. Message bodies keep their native background.
 - Avatar initials and "Sender name only" parsing now take linear time on long or malformed sender text.
 
 ## 1.0.0 — First regular public GitHub release (27 December 2026)

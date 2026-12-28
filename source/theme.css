@@ -5950,18 +5950,28 @@
 @media (forced-colors: none) {
   :root:has(#messagePane[data-y26-conversation]),
   :root[data-y26-expanded-conversation="true"] {
-    --y26-conversation-background: light-dark(#ffffff, #15141a);
+    --y26-conversation-background: light-dark(var(--y26-light-reader, #ffffff), var(--y26-dark-reader, #15141a));
+    --y26-conversation-read-card: light-dark(var(--y26-light-readRow, #ffffff), var(--y26-dark-readRow, #100f14));
+    --y26-conversation-header: light-dark(var(--y26-light-reader, #ffffff), var(--y26-dark-reader, #100f14));
+    /* Shows through transparent message bodies, so it stays independent of the theme. */
     --y26-conversation-read-surface: light-dark(#ffffff, #100f14);
   }
   #messagePane[data-y26-conversation],
   #messagePane[data-y26-conversation] > .y26-conversation-headers {
     background-color: var(--y26-conversation-background)!important;
   }
-  #messagePane[data-y26-conversation] .y26-conversation-item:not([data-unread]):not(:hover):not(:focus-visible),
+  #messagePane[data-y26-conversation] .y26-conversation-heading {
+    color: var(--y26-text);
+  }
+  #messagePane[data-y26-conversation] .y26-conversation-item:not([data-unread]):not(:hover):not(:focus-visible) {
+    background-color: var(--y26-conversation-read-card)!important;
+  }
+  :root[data-y26-expanded-conversation="true"] #messageHeader {
+    background-color: var(--y26-conversation-header)!important;
+  }
   #messagePane[data-y26-conversation] > #messageBrowser:not([hidden]),
   :root[data-y26-expanded-conversation="true"],
-  :root[data-y26-expanded-conversation="true"]:has(#messageHeader) #messagepanebox,
-  :root[data-y26-expanded-conversation="true"] #messageHeader {
+  :root[data-y26-expanded-conversation="true"]:has(#messageHeader) #messagepanebox {
     background-color: var(--y26-conversation-read-surface)!important;
   }
 }
@@ -12052,6 +12062,7 @@
   :root:where([data-y26-light-kind="custom"])[data-y26-light-built-list]:not([data-y26-light-built-secondarytext]) #threadTree :is(.card-layout,tr[is="thread-row"],tr.table-layout):not(.selected,[data-properties~="junk"]:where(:not([data-y26-junk-visual])),[data-properties~="dummy"]) :is(.date,.y26-excerpt,[data-column-name="datecol"]) { color:var(--y26-light-built-list-ink) !important; }
   :root[data-y26-light-built-reader] #messageHeader { --y26-text:var(--y26-light-built-reader-text) !important; color:var(--y26-light-built-reader-text) !important; }
   :root[data-y26-light-built-reader] #messageHeader :is(#expandedsubjectBox,.header-recipient) { color:var(--y26-light-built-reader-text) !important; }
+  :root[data-y26-light-built-reader] #messagePane[data-y26-conversation] .y26-conversation-heading { color:var(--y26-light-built-reader-text) !important; }
 }
 @media (forced-colors: none) and (prefers-contrast: no-preference) and (prefers-color-scheme: dark) {
   :root[data-y26-dark-built-sidebar] #folderPane { color:var(--y26-dark-built-sidebar-text) !important; }
@@ -12066,6 +12077,7 @@
   :root:where([data-y26-dark-kind="custom"])[data-y26-dark-built-list]:not([data-y26-dark-built-secondarytext]) #threadTree :is(.card-layout,tr[is="thread-row"],tr.table-layout):not(.selected,[data-properties~="junk"]:where(:not([data-y26-junk-visual])),[data-properties~="dummy"]) :is(.date,.y26-excerpt,[data-column-name="datecol"]) { color:var(--y26-dark-built-list-ink) !important; }
   :root[data-y26-dark-built-reader] #messageHeader { --y26-text:var(--y26-dark-built-reader-text) !important; color:var(--y26-dark-built-reader-text) !important; }
   :root[data-y26-dark-built-reader] #messageHeader :is(#expandedsubjectBox,.header-recipient) { color:var(--y26-dark-built-reader-text) !important; }
+  :root[data-y26-dark-built-reader] #messagePane[data-y26-conversation] .y26-conversation-heading { color:var(--y26-dark-built-reader-text) !important; }
 }
 
 @media (forced-colors: none) and (prefers-contrast: no-preference) and (prefers-color-scheme: light) {
@@ -12075,6 +12087,9 @@
   }
   :root[data-y26-light-built-readertext]:not([data-y26-light-built-reader]) #messageHeader {
     --y26-text:var(--y26-light-built-readertext) !important;
+    color:var(--y26-light-built-readertext) !important;
+  }
+  :root[data-y26-light-built-readertext]:not([data-y26-light-built-reader]) #messagePane[data-y26-conversation] .y26-conversation-heading {
     color:var(--y26-light-built-readertext) !important;
   }
   :root[data-y26-light-built-sidebartext]:not([data-y26-light-built-sidebar]) #folderPane #folderTree li:not(.selected,.drag-target,.drop-target) > .container,
@@ -12089,6 +12104,9 @@
   }
   :root[data-y26-dark-built-readertext]:not([data-y26-dark-built-reader]) #messageHeader {
     --y26-text:var(--y26-dark-built-readertext) !important;
+    color:var(--y26-dark-built-readertext) !important;
+  }
+  :root[data-y26-dark-built-readertext]:not([data-y26-dark-built-reader]) #messagePane[data-y26-conversation] .y26-conversation-heading {
     color:var(--y26-dark-built-readertext) !important;
   }
   :root[data-y26-dark-built-sidebartext]:not([data-y26-dark-built-sidebar]) #folderPane #folderTree li:not(.selected,.drag-target,.drop-target) > .container,
