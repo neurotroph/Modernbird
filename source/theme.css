@@ -4760,7 +4760,6 @@
   #folderTree li.selected:not(.drag-target):not(.drop-target) > .container {
     background-color: light-dark(var(--y26-light-sidebarSelected, #e5e5f2), var(--y26-dark-sidebarSelected, #303047)) !important;
     color: light-dark(var(--y26-light-sidebarSelectedText, var(--y26-text)), var(--y26-dark-sidebarSelectedText, var(--y26-text))) !important;
-    box-shadow: inset 2px 0 light-dark(var(--y26-light-focusRail, var(--y26-accent)), var(--y26-dark-focusRail, var(--y26-accent)));
   }
   #folderTree .mode-name {
     color: light-dark(var(--y26-light-sidebarMuted, var(--y26-muted)), var(--y26-dark-sidebarMuted, var(--y26-muted))) !important;
@@ -4872,7 +4871,7 @@
     font-weight: 600 !important;
   }
   #folderTree li:not(.selected):not(.drag-target):not(.drop-target) > .container:hover {
-    background-color: light-dark(var(--y26-light-sidebarSelected, var(--y26-hover)), var(--y26-dark-sidebarSelected, var(--y26-hover))) !important;
+    background-color: color-mix(in srgb, currentColor 3%, transparent) !important;
   }
   #folderPaneSplitter, #messagePaneSplitter {
     background-color: var(--y26-divider) !important;
@@ -7904,9 +7903,7 @@
     & #calendar-list > li.selected {
       background-color: var(--y26-hover) !important;
       color: var(--y26-text) !important;
-      box-shadow: inset 2px 0 var(--y26-accent);
     }
-    & #calendar-list > li:not(.selected):hover { background-color: var(--y26-hover); }
   }
   :is(#calSidebar:has(#minimonth-pane[current="calendar"]),#today-pane-panel[current="calendar"]) calendar-minimonth {
     --mmMainBackground: var(--y26-sidebar) !important;
@@ -8402,7 +8399,6 @@
       ) {
         background-color: var(--y26-hover) !important;
         color: var(--y26-text) !important;
-        box-shadow: inset 2px 0 var(--y26-accent) !important;
       }
 
       
@@ -8429,7 +8425,6 @@
    #calendar-list > li.selected {
         background-color: var(--y26-hover) !important;
         color: var(--y26-text) !important;
-        box-shadow: inset 2px 0 var(--y26-accent) !important;
       }
 :root#messengerWindow[data-y26-accent]
     #calendarTabPanel
@@ -8445,10 +8440,6 @@
    #task-tree-filtergroup {
         padding-inline: 0 !important;
       }
-:root#messengerWindow[data-y26-accent] #calendarTabPanel #calSidebar:has(#sidePanelNewTask:not([hidden])) #task-tree-filtergroup > radio[selected]:not([selected="false"],[disabled],:disabled):dir(rtl),
-:root#messengerWindow[data-y26-accent] #calendarTabPanel #calSidebar:has(#sidePanelNewTask:not([hidden])) #calendar-list > li.selected:dir(rtl) {
-  box-shadow: inset -2px 0 var(--y26-accent) !important;
-}
 
 }
 
@@ -8515,8 +8506,6 @@
       :is(.bookRow,.listRow).selected
       > :is(.bookRow-container,.listRow-container) {
         background-color: var(--y26-hover) !important;
-        box-shadow: inset 2px 0
-          var(--y26-accent) !important;
       }
 
       
@@ -8534,9 +8523,6 @@
         font-size: 14px !important;
         min-block-size: 34px !important;
       }
-:root[data-y26-accent]:not([uidensity="touch"]):has(#booksPane):has(#cardsPane):has(#detailsPane) #booksPane #books :is(.bookRow,.listRow).selected:dir(rtl) > :is(.bookRow-container,.listRow-container) {
-  box-shadow: inset -2px 0 var(--y26-accent) !important;
-}
 
 }
 
@@ -8890,19 +8876,16 @@
       #today-pane-panel #agenda .agenda-listitem-details-inner {
         font-size: 13px !important;
       }
-
-      :root[data-y26-accent]:not([uidensity="touch"])
-      #today-pane-panel #agenda
-      .agenda-listitem.selected > .agenda-listitem-details {
-        box-shadow: inset 2px 0 var(--y26-accent) !important;
-      }
-
-      :root[data-y26-accent]:not([uidensity="touch"])
-      #today-pane-panel #agenda
-      .agenda-listitem.selected:dir(rtl) > .agenda-listitem-details {
-        box-shadow: inset -2px 0 var(--y26-accent) !important;
-      }
     }
+/* Sidebar lists: hover stays lighter than the selected fill.
+   A translucent text tint adapts to each sidebar background. */
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  :root[data-y26-accent] #calendarTabPanel #calendar-list > li:not(.selected,[aria-selected="true"]):hover,
+  :root#messengerWindow[data-y26-accent] #calendarTabPanel #calSidebar:has(#sidePanelNewTask:not([hidden])) #task-tree-filtergroup > radio:not([selected]:not([selected="false"]),[disabled],:disabled):hover,
+  :root[data-y26-accent]:has(#booksPane):has(#cardsPane):has(#detailsPane) #booksPane #books :is(.bookRow,.listRow):not(.selected) > :is(.bookRow-container,.listRow-container):hover {
+    background-color: color-mix(in srgb, currentColor 3%, transparent) !important;
+  }
+}
 /* Preview: __y26TodayAgendaSpacingPreview */
 @media (forced-colors: none) and
            (prefers-contrast: no-preference) {
@@ -10887,7 +10870,6 @@
    }
    :root[data-y26-light-kind="custom"][data-y26-light-selection] #calendar-list li:is(.selected,[aria-selected="true"]) {
      background-color: color-mix(in srgb,var(--y26-split-calendar) 16%,var(--y26-sidebar)) !important;
-     box-shadow: inset 2px 0 0 var(--y26-split-calendar-line,var(--y26-split-calendar)) !important;
    }
    :root[data-y26-light-kind="custom"][data-y26-light-selection] #calendarTabPanel button.calview-toggle-item:is([aria-selected="true"],[aria-pressed="true"],[aria-checked="true"],[checked]:not([checked="false"])) {
      color: var(--y26-text) !important;
@@ -11242,7 +11224,6 @@
    }
    :root[data-y26-dark-kind="custom"][data-y26-dark-selection] #calendar-list li:is(.selected,[aria-selected="true"]) {
      background-color: color-mix(in srgb,var(--y26-split-calendar) 16%,var(--y26-sidebar)) !important;
-     box-shadow: inset 2px 0 0 var(--y26-split-calendar-line,var(--y26-split-calendar)) !important;
    }
    :root[data-y26-dark-kind="custom"][data-y26-dark-selection] #calendarTabPanel button.calview-toggle-item:is([aria-selected="true"],[aria-pressed="true"],[aria-checked="true"],[checked]:not([checked="false"])) {
      color: var(--y26-text) !important;
@@ -11717,7 +11698,7 @@
 :root:where([data-y26-light-kind="custom"])[data-y26-light-built-list] :is(#threadPane,#threadTree) { --y26-light-unreadRow:color-mix(in srgb,var(--y26-light-built-list) 92%,var(--y26-light-built-list-shade)) !important; --y26-light-hoverRow:color-mix(in srgb,var(--y26-light-built-list) 85%,var(--y26-light-built-list-shade)) !important; --y26-unread:var(--y26-light-unreadRow); --y26-hover:var(--y26-light-hoverRow); }
 :root:where([data-y26-light-kind="custom"])[data-y26-light-built-selection] #threadTree { --y26-split-selection:var(--y26-light-built-selection) !important; --y26-split-hover:var(--y26-light-built-selection) !important; --y26-split-selection-text:var(--y26-light-built-selection-ink) !important; }
 :root:where([data-y26-light-kind="custom"])[data-y26-light-built-folder] #folderPane { --y26-split-folder:var(--y26-light-built-folder) !important; --y26-split-folder-text:var(--y26-light-built-folder-ink) !important; }
-:root#messengerWindow[data-y26-accent]:is([data-y26-light-kind="custom"],[data-y26-light-seeded])[data-y26-light-built-calendar] #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { background-color:var(--y26-light-built-calendar) !important; color:var(--y26-light-built-calendar-ink) !important; box-shadow:inset 2px 0 var(--y26-light-built-calendar-ink) !important; }
+:root#messengerWindow[data-y26-accent]:is([data-y26-light-kind="custom"],[data-y26-light-seeded])[data-y26-light-built-calendar] #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { background-color:var(--y26-light-built-calendar) !important; color:var(--y26-light-built-calendar-ink) !important; }
 :root#messengerWindow[data-y26-accent][data-y26-light-built-calendar] #calendarTabPanel {
   --y26-split-calendar-line:var(--y26-light-built-calendar-ink);
   --viewDayLabelSelectedBackground:var(--y26-light-built-calendar) !important;
@@ -11752,7 +11733,7 @@
 :root:where([data-y26-dark-kind="custom"])[data-y26-dark-built-list] :is(#threadPane,#threadTree) { --y26-dark-unreadRow:color-mix(in srgb,var(--y26-dark-built-list) 92%,var(--y26-dark-built-list-shade)) !important; --y26-dark-hoverRow:color-mix(in srgb,var(--y26-dark-built-list) 85%,var(--y26-dark-built-list-shade)) !important; --y26-unread:var(--y26-dark-unreadRow); --y26-hover:var(--y26-dark-hoverRow); }
 :root:where([data-y26-dark-kind="custom"])[data-y26-dark-built-selection] #threadTree { --y26-split-selection:var(--y26-dark-built-selection) !important; --y26-split-hover:var(--y26-dark-built-selection) !important; --y26-split-selection-text:var(--y26-dark-built-selection-ink) !important; }
 :root:where([data-y26-dark-kind="custom"])[data-y26-dark-built-folder] #folderPane { --y26-split-folder:var(--y26-dark-built-folder) !important; --y26-split-folder-text:var(--y26-dark-built-folder-ink) !important; }
-:root#messengerWindow[data-y26-accent]:is([data-y26-dark-kind="custom"],[data-y26-dark-seeded])[data-y26-dark-built-calendar] #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { background-color:var(--y26-dark-built-calendar) !important; color:var(--y26-dark-built-calendar-ink) !important; box-shadow:inset 2px 0 var(--y26-dark-built-calendar-ink) !important; }
+:root#messengerWindow[data-y26-accent]:is([data-y26-dark-kind="custom"],[data-y26-dark-seeded])[data-y26-dark-built-calendar] #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { background-color:var(--y26-dark-built-calendar) !important; color:var(--y26-dark-built-calendar-ink) !important; }
 :root#messengerWindow[data-y26-accent][data-y26-dark-built-calendar] #calendarTabPanel {
   --y26-split-calendar-line:var(--y26-dark-built-calendar-ink);
   --viewDayLabelSelectedBackground:var(--y26-dark-built-calendar) !important;
@@ -12711,7 +12692,6 @@
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:not(.selected,[aria-selected="true"]) { color:var(--y26-light-built-sidebartext,var(--y26-light-built-sidebar-text,#F1F2F5)) !important; }
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li :is(.calendar-name,.calendar-list-icon,.calendar-more-button) { color:inherit !important; fill:color-mix(in srgb,currentColor 20%,transparent) !important; stroke:currentColor !important; }
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:not(.selected,[aria-selected="true"]):hover { background-color:#41445A !important; color:#F1F2F5 !important; }
-:root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { box-shadow:inset 2px 0 var(--y26-light-built-calendar-ink,#67CFDB) !important; }
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:focus-visible { outline-color:var(--y26-light-built-focus,#67CFDB) !important; }
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #minimonth-pane :is(calendar-minimonth,#calMinimonth) { --mmHighlightBackground:#41445A !important; --mmHighlightColor:#F1F2F5 !important; --mmDayOtherColor:#B1B8C5 !important; --mmDayBusyColor:#67CFDB !important; --mmBoxBorderColor:#414657 !important; --mmDayTodayBorderColor:#0098FF !important; --mmDayTodayBackground:#0098FF !important; --mmDayTodayColor:#142A3B !important; border-color:#414657 !important; }
 :root[data-y26-accent][data-y26-light-kind="mail-inspired"][data-y26-light-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #minimonth-pane :is(calendar-minimonth,#calMinimonth) :is(.minimonth-week,.minimonth-row-header-week) { background-color:transparent !important; color:var(--y26-light-built-sidebartext,var(--y26-light-built-sidebar-text,#F1F2F5)) !important; border-inline-end-color:#414657 !important; }
@@ -12750,7 +12730,6 @@
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:not(.selected,[aria-selected="true"]) { color:var(--y26-dark-built-sidebartext,var(--y26-dark-built-sidebar-text,#F1F2F5)) !important; }
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li :is(.calendar-name,.calendar-list-icon,.calendar-more-button) { color:inherit !important; fill:color-mix(in srgb,currentColor 20%,transparent) !important; stroke:currentColor !important; }
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:not(.selected,[aria-selected="true"]):hover { background-color:#41445A !important; color:#F1F2F5 !important; }
-:root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:is(.selected,[aria-selected="true"]) { box-shadow:inset 2px 0 var(--y26-dark-built-calendar-ink,#67CFDB) !important; }
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #calendar-list > li:focus-visible { outline-color:var(--y26-dark-built-focus,#67CFDB) !important; }
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #minimonth-pane :is(calendar-minimonth,#calMinimonth) { --mmHighlightBackground:#41445A !important; --mmHighlightColor:#F1F2F5 !important; --mmDayOtherColor:#B1B8C5 !important; --mmDayBusyColor:#67CFDB !important; --mmBoxBorderColor:#303033 !important; --mmDayTodayBorderColor:#0098FF !important; --mmDayTodayBackground:#0098FF !important; --mmDayTodayColor:#142A3B !important; border-color:#303033 !important; }
 :root[data-y26-accent][data-y26-dark-kind="mail-inspired"][data-y26-dark-preset="infomaniak"]#messengerWindow #calendarTabPanel #calSidebar #minimonth-pane :is(calendar-minimonth,#calMinimonth) :is(.minimonth-week,.minimonth-row-header-week) { background-color:transparent !important; color:var(--y26-dark-built-sidebartext,var(--y26-dark-built-sidebar-text,#F1F2F5)) !important; border-inline-end-color:#303033 !important; }

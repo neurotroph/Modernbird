@@ -691,7 +691,6 @@ main .toggle:has(> input:disabled){
 #themeForm .lp-stage[data-theme-kind="custom"] .lp-native-calendar-name.is-selected {
   background:color-mix(in srgb,var(--lp-splitCalendar,var(--lp-sidebarText)) 13%,var(--lp-sidebar));
   color:var(--lp-sidebarText);
-  box-shadow:inset 2px 0 var(--lp-splitCalendarLine,var(--lp-textAccent));
 }
 #themeForm .lp-native-calendar-name.is-selected::before { display:none; }
 @media (max-width: 850px) {
@@ -929,12 +928,12 @@ main .toggle:has(> input:disabled){
   }
 }
 
-/* Match the native Inbox folder's rounded inset selection marker. */
+/* Match the native Inbox folder's selection: rounded fill, no accent rail. */
 @media (forced-colors: none) and (prefers-contrast: no-preference) {
   #themeForm .lp-rail > .lp-current {
     border-radius:6px;
     border:0;
-    box-shadow:inset 2px 0 var(--lp-splitFocusRail,var(--lp-focusRail));
+    box-shadow:none;
   }
   #themeForm .lp-rail > .lp-current::before { display:none; }
 }

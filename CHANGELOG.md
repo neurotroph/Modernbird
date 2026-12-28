@@ -4,6 +4,8 @@
 
 - Thunderbird 162: the declared compatibility range is now 153.0 to 162.x.
 - New setting "Show sender address" (Settings → Message appearance) shows the sender's email address below the name in the reading pane header. Off by default, which keeps the previous display.
+- Selected items in the folder pane, calendar list, task filters and address book no longer have an accent line on their left edge. Keyboard focus markers are unchanged.
+- Hovering over mail folders, calendars, task filters and address books uses a lighter fill than the selected item.
 - Avatar initials and "Sender name only" parsing now take linear time on long or malformed sender text.
 
 ## 1.0.0 — First regular public GitHub release (27 December 2026)
